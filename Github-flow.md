@@ -1,5 +1,3 @@
-# Github flow
-
 ![GitHub Flow Model](http://cdn-ak.f.st-hatena.com/images/fotolife/s/shoma2da/20151104/20151104223339.png)
 
 
