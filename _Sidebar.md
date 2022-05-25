@@ -3,7 +3,7 @@
 ### 📄  Documents
 - [Git Flow](https://github.com/ttukttak3/ttukttak/wiki/Github-flow)
 - [Backlog(미정)](#)
-- [Tech Stack(미정)](#)
+- [Tech Stack](https://github.com/ttukttak3/ttukttak/wiki/Teck-Stack)
 
 
 ### 📌 Rules
