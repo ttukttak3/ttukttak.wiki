@@ -14,3 +14,8 @@
 > prop 타입 지정, 기본값 설정
 > https://ko.reactjs.org/docs/typechecking-with-proptypes.html
 > https://www.npmjs.com/package/prop-types
+
+5. styled-component
+> https://styled-components.com/docs
+> ThemeProvider : https://wonit.tistory.com/366
+
