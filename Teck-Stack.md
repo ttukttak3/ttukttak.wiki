@@ -13,3 +13,4 @@
 4. PropTypes
 > prop 타입 지정, 기본값 설정
 > https://ko.reactjs.org/docs/typechecking-with-proptypes.html
+> https://www.npmjs.com/package/prop-types
